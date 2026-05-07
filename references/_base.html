@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLAYBOOK_TITLE</title>
+
+  <!-- Syne · DM Sans · Space Grotesk · JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+  <div class="progress-bar" id="progress-bar"></div>
+
+  <!-- Mobile toggle (hidden on desktop via CSS) -->
+  <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">☰</button>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-inner">
+      <div class="sidebar-header">
+        <span class="sidebar-logo">Zero-to-Hero Playbook</span>
+        <span class="sidebar-title">PLAYBOOK_TITLE</span>
+      </div>
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <!--
+          One <button> per section. Substitute SECTION_N_NUM and SECTION_N_TITLE.
+
+          <button class="sidebar-link" data-index="0">
+            <span class="sidebar-link-num">01</span>
+            <span class="sidebar-link-text">SECTION_1_TITLE</span>
+          </button>
+          <button class="sidebar-link" data-index="1">
+            <span class="sidebar-link-num">02</span>
+            <span class="sidebar-link-text">SECTION_2_TITLE</span>
+          </button>
+          ...
+        -->
+        SIDEBAR_LINKS
+      </nav>
+    </div>
+  </aside>
+
+  <main class="main-content" id="main">

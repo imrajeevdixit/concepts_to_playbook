@@ -1,0 +1,36 @@
+{
+  "_comment": "Per-section resource registry. Each Phase 2 research agent writes its own resource-registry-0N.json. Phase 2.5 merges all into resource-registry.json and deduplicates.",
+  "section_id": "0N",
+  "section_slug": "section-slug",
+  "resources": [
+    {
+      "url": "https://example.com/resource",
+      "title": "Resource Title",
+      "description": "One to two sentence summary of what this resource covers.",
+      "year": 2024,
+      "resource_type": "official_docs",
+      "quality_signal": "official domain — kubernetes.io",
+      "flags": []
+    },
+    {
+      "url": "https://youtube.com/watch?v=XXXX&t=120s",
+      "title": "Video Title",
+      "description": "What this specific segment covers.",
+      "year": 2023,
+      "resource_type": "youtube_tutorial",
+      "quality_signal": "150k views, TechWorld with Nana",
+      "timestamp_start": "2:00",
+      "timestamp_end": "8:30",
+      "flags": []
+    },
+    {
+      "url": "https://github.com/org/repo",
+      "title": "org/repo",
+      "description": "What this repo demonstrates.",
+      "year": 2024,
+      "resource_type": "github_example",
+      "quality_signal": "11.2k stars",
+      "flags": []
+    }
+  ]
+}
